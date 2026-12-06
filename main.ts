@@ -10,7 +10,12 @@
 // Run it:
 //   node main.ts
 
+// The roast line — exactly 95 characters, one sentence, printed verbatim.
 const ROAST =
   "My AI agent is a middle manager: it does no work, takes all the credit, and bills by the token.";
 
-console.log(ROAST);
+function main() {
+  console.log(ROAST);
+}
+
+main();
